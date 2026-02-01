@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ek Chota sa Surprise</title>
+    <style>
+        body { background: #fff5f5; text-align: center; font-family: 'Georgia', serif; padding-top: 100px; }
+        .box { border: 2px solid #ff4d4d; display: inline-block; padding: 40px; border-radius: 15px; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: #ff4d4d; }
+        .nazm { font-size: 20px; line-height: 1.8; color: #333; display: none; margin-top: 20px; }
+        button { background: #ff4d4d; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Ek Tohfa Aapke Liye...</h1>
+    <button onclick="showNazm()">Isey Kholiye</button>
+    
+    <div id="content" class="nazm">
+        Pehli nazar ka jaadu tha ya dil ki koi shararat,<br>
+        Tumse milkar hi jaani maine mohabbat ki haqiqat.<br><br>
+        <strong>Hamesha ke liye tumhara! ❤️</strong>
+    </div>
+</div>
+
+<script>
+    function showNazm() {
+        document.getElementById('content').style.display = 'block';
+        document.querySelector('button').style.display = 'none';
+    }
+</script>
+
+</body>
+</html>
